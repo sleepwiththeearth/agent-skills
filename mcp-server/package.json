@@ -1,0 +1,25 @@
+{
+  "name": "sleepwiththeearth-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sleep with the Earth MCP server: read-only sun, moon and geomagnetic facts for a place and night, plain sourced notes on noise colours and tunings, and a command to make plain noise.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "stdio": "tsx src/stdio.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261107.1",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2",
+    "vitest": "5.1.0",
+    "wrangler": "4.158.0"
+  }
+}

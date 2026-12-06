@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sleep-with-the-earth",
+  "version": "0.1.0",
+  "description": "Facts about the night for any place and date: sunset, full darkness, sunrise, moon phase, moonrise and moonset, and current geomagnetic activity from NOAA. Plain sourced notes on brown, pink and white noise, 432 Hz, 528 Hz and the Schumann resonance, and a safe ffmpeg or SoX command for plain noise. One skill plus Sleep with the Earth's read-only MCP server.",
+  "author": {
+    "name": "Sleep with the Earth",
+    "url": "https://sleepwiththeearth.com"
+  },
+  "homepage": "https://sleepwiththeearth.com/mcp",
+  "repository": "https://github.com/sleepwiththeearth/agent-skills",
+  "license": "MIT",
+  "keywords": ["sleep-with-the-earth", "sunset", "moon-phase", "twilight", "kp-index", "noaa", "brown-noise", "schumann-resonance", "ffmpeg", "mcp"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "sleep-with-the-earth": { "trust": "untrusted" }
+      }
+    }
+  }
+}

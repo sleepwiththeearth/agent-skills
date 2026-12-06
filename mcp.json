@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "sleep-with-the-earth": {
+      "type": "streamable-http",
+      "url": "https://mcp.sleepwiththeearth.com/mcp"
+    }
+  }
+}
